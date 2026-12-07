@@ -20,7 +20,15 @@ Download [index.html](index.html) and open it in a modern browser. No installati
 
 Inspired by Leonhard Euler's 1739 *Tentamen novae theoriae musicae* and 1774 *Speculum Musicum*, and later developments in toroidal Tonnetz geometry.
 
-The current v0.1 prototype uses twelve-tone equal temperament. Emotional association scores are experimental heuristic weights, not validated measurements or universal meanings. The pitch-class torus is distinct from a continuous oscillator-phase torus.
+The pitch-class torus is distinct from a continuous oscillator-phase torus.
+
+## Semantic vocabulary
+
+The experimental vocabulary now combines seed words for each sounding pitch class with chord quality, interval composition, pitch height, tonal context, tuning deviation, transitions and personal listening observations. In Why / rate, switch Pitch vocabulary to Acoustic/context only for a baseline comparison. Seed words are authored hypotheses, not established pitch-emotion relationships. See [key-mood research](https://journals.sagepub.com/doi/10.1177/102986490500900208). Ratings are stored locally by pitch set, register, instrument, tonal center, mode and tuning; existing 12-TET ratings retain their original keys.
+
+## Tuning experiments
+
+Select a tuning in the main toolbar: 12-TET, fixed 5-limit just intonation, Pythagorean, quarter-comma meantone, or 12-note fifth-chain subsets of 19-EDO and 31-EDO. The Tonnetz stays a twelve-pitch-class interface; these are not complete 19- or 31-note lattices. A4 remains 440 Hz, and alternate tunings use the selected tonal center as their degree reference. Switching tuning smoothly retunes held oscillators. Why / rate displays frequency, interval cents and deviation from a selected 5-limit reference. These deviations inform heuristic semantic scores, not a calibrated psychoacoustic model. See [Scholtz, Algorithms for Mapping Diatonic Keyboard Tunings and Temperaments](https://www.mtosmt.org/issues/mto.98.4.4/mto.98.4.4.scholtz.html). Fixed just tuning cannot keep every chord pure; historical fifth chains also contain a wolf interval at their boundary.
 
 ## GitHub Pages
 
@@ -28,5 +36,5 @@ Publish from the `main` branch and `/ (root)` in **Settings → Pages → Build 
 
 ## Future research
 
-Just intonation, torus knots and phase trajectories, Hopf projections, harmonic potential landscapes, and controlled listening experiments.
+Full microtonal lattices, adaptive just intonation, torus knots and phase trajectories, Hopf projections, harmonic potential landscapes, and controlled listening experiments.
 
